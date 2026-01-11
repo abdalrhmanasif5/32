@@ -1,0 +1,89 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model AdminUser {
+  id           String   @id @default(cuid())
+  username     String   @unique
+  passwordHash String
+  role         String   @default("admin")
+  createdAt    DateTime @default(now())
+}
+
+model Work {
+  id            String      @id @default(cuid())
+  titleAr       String
+  titleEn       String
+  slug          String      @unique
+  category      String
+  location      String
+  year          Int
+  descriptionAr String      @db.LongText
+  descriptionEn String      @db.LongText
+  coverImage    String
+  images        WorkImage[]
+  createdAt     DateTime    @default(now())
+
+  @@index([createdAt])
+}
+
+model WorkImage {
+  id        String   @id @default(cuid())
+  workId    String
+  imagePath String
+  captionAr String?  @db.VarChar(191)
+  captionEn String?  @db.VarChar(191)
+  durationTextAr String? @db.VarChar(191)
+  durationTextEn String? @db.VarChar(191)
+  takenAt   DateTime?
+  order     Int      @default(0)
+  work      Work     @relation(fields: [workId], references: [id], onDelete: Cascade)
+
+  @@index([workId, order])
+}
+
+model Package {
+  id          String   @id @default(cuid())
+  nameAr      String
+  nameEn      String
+  priceTextAr String
+  priceTextEn String
+  featuresAr  Json
+  featuresEn  Json
+  isPopular   Boolean  @default(false)
+}
+
+model Addon {
+  id            String @id @default(cuid())
+  titleAr       String
+  titleEn       String
+  priceTextAr   String
+  priceTextEn   String
+  descriptionAr String @db.LongText
+  descriptionEn String @db.LongText
+}
+
+model Message {
+  id        String   @id @default(cuid())
+  name      String
+  phone     String
+  email     String?
+  subject   String
+  message   String   @db.LongText
+  isRead    Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+}
+
+model SiteSetting {
+  id    String @id @default(cuid())
+  key   String @unique
+  value String @db.LongText
+}
+

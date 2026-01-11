@@ -1,0 +1,28 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B0A12"/>
+      <stop offset="0.5" stop-color="#120C24"/>
+      <stop offset="1" stop-color="#0B0A12"/>
+    </linearGradient>
+    <linearGradient id="p" x1="160" y1="170" x2="1040" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7B4EFF" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#5B2EFF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="950" cy="240" r="240" fill="#5B2EFF" fill-opacity="0.14"/>
+  <circle cx="260" cy="610" r="280" fill="#7B4EFF" fill-opacity="0.10"/>
+  <rect x="120" y="150" width="960" height="500" rx="40" fill="rgba(255,255,255,0.035)" stroke="rgba(255,255,255,0.10)"/>
+  <rect x="170" y="200" width="860" height="400" rx="28" fill="url(#p)"/>
+  <g stroke="white" stroke-opacity="0.85" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M380 560V300"/>
+    <path d="M520 560V260"/>
+    <path d="M660 560V320"/>
+    <path d="M800 560V280"/>
+    <path d="M330 560H870"/>
+  </g>
+  <text x="170" y="125" fill="rgba(255,255,255,0.75)" font-family="system-ui,Segoe UI,Arial" font-size="24">Demo Work 02</text>
+</svg>
+
