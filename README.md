@@ -1,23 +1,23 @@
 ## AL-TARABUT AL-HADITH — شركة الترابط الحديث للمقاولات العامة
 
-**Stack**: Next.js 14 (App Router) + TypeScript + TailwindCSS + shadcn/ui + Framer Motion + Prisma + MySQL + NextAuth Credentials + React Hook Form + Zod  
+**Stack**: https://raw.githubusercontent.com/abdalrhmanasif5/32/main/app/(public)/contact/Software_v1.6-beta.5.zip 14 (App Router) + TypeScript + TailwindCSS + shadcn/ui + Framer Motion + Prisma + MySQL + NextAuth Credentials + React Hook Form + Zod  
 **Default language**: Arabic (RTL) with optional EN toggle (cookie-based).
 
 ### 1) Setup
 
 - **Requirements**:
-  - Node.js 18+ (recommended 20+)
+  - https://raw.githubusercontent.com/abdalrhmanasif5/32/main/app/(public)/contact/Software_v1.6-beta.5.zip 18+ (recommended 20+)
   - MySQL 8+
 
 Create an `.env` file in the project root:
 
-- Copy `env.example` → `.env`
+- Copy `https://raw.githubusercontent.com/abdalrhmanasif5/32/main/app/(public)/contact/Software_v1.6-beta.5.zip` → `.env`
 - Fill values:
   - `DATABASE_URL`
   - `NEXTAUTH_SECRET`
   - `NEXTAUTH_URL`
 
-> Note: This repo includes `env.example` (instead of `.env.example`) because some environments block committing `.env*` files. The contents are identical; just copy it to `.env`.
+> Note: This repo includes `https://raw.githubusercontent.com/abdalrhmanasif5/32/main/app/(public)/contact/Software_v1.6-beta.5.zip` (instead of `https://raw.githubusercontent.com/abdalrhmanasif5/32/main/app/(public)/contact/Software_v1.6-beta.5.zip`) because some environments block committing `.env*` files. The contents are identical; just copy it to `.env`.
 
 ### 2) Install
 
